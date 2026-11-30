@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T21:32:22",
+  "generated": "2026-11-30T10:45:43",
   "events": [
     {
       "uid": "NAGVA-San_Francisco_Red,_White_&_Blue_Ball_13-2024-07-05T00:00:00",
@@ -5759,25 +5759,6 @@
       "image": null
     },
     {
-      "uid": "ocoee_coed_league-season-tbd-placeholder",
-      "club": "Ocoee Coed League",
-      "title": "Co-Ed Volleyball League (season dates TBD)",
-      "start": "2026-11-29T18:30:00",
-      "end": null,
-      "all_day": false,
-      "location": "Jim Beech Recreation Center",
-      "address": null,
-      "lat": 28.5867689,
-      "lng": -81.5196927,
-      "description": "The Co-ed Volleyball League will feature a 7-game regular season, followed by playoffs for qualifying teams. Games are played on Tuesday nights at 6:30 pm, 7:30 pm, and 8:30 pm. Upcoming league season dates will be announced. Games are played at Jim Beech Recreation Center. Players must be at least 18 years old to participate. Volleyball Participation Waiver Required. If interested, please email Alex Gonzalez or call Parks and Leisure Services at 407-905-3180 .\n\nVolleyball Participation Waiver: https://ocoee-recreation-parks-and-rec.app.transform.civicplus.com/forms/35724\n\nEmail contact: agonzalez@ocoee.org\n\nCall Parks and Recreation Leisure Services: 407-905-3180",
-      "url": "https://www.ocoee.org/171/Adult-Programs",
-      "skill_level": "All Levels",
-      "gym_type": "League",
-      "net_height": "Co-ed",
-      "price": null,
-      "image": null
-    },
-    {
       "uid": "Greater_Orlando_Volleyball_Club-Grass_Pick_Up-2026-11-30T18:00:00",
       "club": "Greater Orlando Volleyball Club",
       "title": "Grass Pick Up",
@@ -5794,6 +5775,25 @@
       "gym_type": "Open Gym",
       "net_height": "Men's, Co-ed",
       "price": 0.0,
+      "image": null
+    },
+    {
+      "uid": "ocoee_coed_league-season-tbd-placeholder",
+      "club": "Ocoee Coed League",
+      "title": "Co-Ed Volleyball League (season dates TBD)",
+      "start": "2026-11-30T18:30:00",
+      "end": null,
+      "all_day": false,
+      "location": "Jim Beech Recreation Center",
+      "address": null,
+      "lat": 28.5867689,
+      "lng": -81.5196927,
+      "description": "The Co-ed Volleyball League will feature a 7-game regular season, followed by playoffs for qualifying teams. Games are played on Tuesday nights at 6:30 pm, 7:30 pm, and 8:30 pm. Upcoming league season dates will be announced. Games are played at Jim Beech Recreation Center. Players must be at least 18 years old to participate. Volleyball Participation Waiver Required. If interested, please email Alex Gonzalez or call Parks and Leisure Services at 407-905-3180 .\n\nVolleyball Participation Waiver: https://ocoee-recreation-parks-and-rec.app.transform.civicplus.com/forms/35724\n\nEmail contact: agonzalez@ocoee.org\n\nCall Parks and Recreation Leisure Services: 407-905-3180",
+      "url": "https://www.ocoee.org/171/Adult-Programs",
+      "skill_level": "All Levels",
+      "gym_type": "League",
+      "net_height": "Co-ed",
+      "price": null,
       "image": null
     },
     {
@@ -8723,6 +8723,44 @@
       "image": null
     },
     {
+      "uid": "Meadow_Woods_Recreation_Center-Youth_Volleyball_Member_Time-2027-02-28T13:00:00",
+      "club": "Meadow Woods Recreation Center",
+      "title": "Youth Volleyball Member Time",
+      "start": "2027-02-28T13:00:00",
+      "end": "2027-02-28T15:00:00",
+      "all_day": false,
+      "location": "Meadow Woods Recreation Center",
+      "address": null,
+      "lat": 28.3800366,
+      "lng": -81.355181,
+      "description": null,
+      "url": "https://www.calendarwiz.com/calendars/calendar.php?crd=meadowwoods&",
+      "skill_level": "All Levels",
+      "gym_type": "Open Gym",
+      "net_height": "Men's, Co-ed",
+      "price": null,
+      "image": null
+    },
+    {
+      "uid": "Meadow_Woods_Recreation_Center-Adult_Volleyball_Member_Time-2027-02-28T15:00:00",
+      "club": "Meadow Woods Recreation Center",
+      "title": "Adult Volleyball Member Time",
+      "start": "2027-02-28T15:00:00",
+      "end": "2027-02-28T17:30:00",
+      "all_day": false,
+      "location": "Meadow Woods Recreation Center",
+      "address": null,
+      "lat": 28.3800366,
+      "lng": -81.355181,
+      "description": null,
+      "url": "https://www.calendarwiz.com/calendars/calendar.php?crd=meadowwoods&",
+      "skill_level": "All Levels",
+      "gym_type": "Open Gym",
+      "net_height": "Men's, Co-ed",
+      "price": null,
+      "image": null
+    },
+    {
       "uid": "NAGVA-Oak_City_Challenge_2027-2027-03-06T00:00:00",
       "club": "NAGVA",
       "title": "Oak City Challenge 2027",
@@ -8923,7 +8961,7 @@
       "address": "16501 W 116th St, Lenexa, KS 66219, USA",
       "lat": 38.9172787,
       "lng": -94.7768345,
-      "description": "Contacts: Director | Registrar | Regional Commissioners | Jsaquan Alexander-Riley | Brandon Morgan\n\nDivisions: Tournament Cap | B | BB | Mod A3 | 36 | 12 | 12 | 6 | Women's | 6 | Waitlist Priority | Teams will be confirmed as they pay, and the divisional caps will be changed accordingly. The caps shown on this page are subject to change at ANY time. | Waitlist Date\n\nRegistration: Date/Time | Location\n\nSeeding Party: Date/Time | Location\n\nBanquet/Awards Party: Date/Time | Location | Tournament News\n\nPayment Deadlines: February 1, 2027 | 450 | March 1, 2027 | March 21, 2027 | Addl. Player Fee | 500 | 550 | 60\n\nPayment Details: Personal Check | Cashier's Check | false | false | Payment Link | Venmo | @Jsaquan-Alexander         please include team name, division and captain's email address in the memo section when paying\n\nMore info: https://www.nagva.org/tournaments-1/heart-of-america-classic-'26",
+      "description": "Contacts: Director | Registrar | Regional Commissioners | Jsaquan Alexander-Riley | Jsaquan Alexander-Riley\n\nDivisions: Tournament Cap | B | BB | Mod A3 | 36 | 12 | 12 | 6 | Women's | 6 | Waitlist Priority | Teams will be confirmed as they pay, and the divisional caps will be changed accordingly. The caps shown on this page are subject to change at ANY time. | Waitlist Date\n\nRegistration: Date/Time | Location\n\nSeeding Party: Date/Time | Location\n\nBanquet/Awards Party: Date/Time | Location | Tournament News\n\nPayment Deadlines: February 1, 2027 | 450 | March 1, 2027 | March 21, 2027 | Addl. Player Fee | 500 | 550 | 60\n\nPayment Details: Personal Check | Cashier's Check | false | false | Payment Link | Venmo | @Jsaquan-Alexander         please include team name, division and captain's email address in the memo section when paying\n\nMore info: https://www.nagva.org/tournaments-1/heart-of-america-classic-'26",
       "url": "https://www.nagva.org/tournaments-1/heart-of-america-classic-'26",
       "skill_level": "B/BB",
       "gym_type": "Tournament",
