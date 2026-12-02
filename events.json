@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T04:21:11",
+  "generated": "2026-12-02T05:09:59",
   "events": [
     {
       "uid": "NAGVA-San_Francisco_Red,_White_&_Blue_Ball_13-2024-07-05T00:00:00",
@@ -5778,25 +5778,6 @@
       "image": null
     },
     {
-      "uid": "ocoee_coed_league-season-tbd-placeholder",
-      "club": "Ocoee Coed League",
-      "title": "Co-Ed Volleyball League (season dates TBD)",
-      "start": "2026-12-01T18:30:00",
-      "end": null,
-      "all_day": false,
-      "location": "Jim Beech Recreation Center",
-      "address": null,
-      "lat": 28.5867689,
-      "lng": -81.5196927,
-      "description": "The Co-ed Volleyball League will feature a 7-game regular season, followed by playoffs for qualifying teams. Games are played on Tuesday nights at 6:30 pm, 7:30 pm, and 8:30 pm. Upcoming league season dates will be announced. Games are played at Jim Beech Recreation Center. Players must be at least 18 years old to participate. Volleyball Participation Waiver Required. If interested, please email Alex Gonzalez or call Parks and Leisure Services at 407-905-3180 .\n\nVolleyball Participation Waiver: https://ocoee-recreation-parks-and-rec.app.transform.civicplus.com/forms/35724\n\nEmail contact: agonzalez@ocoee.org\n\nCall Parks and Recreation Leisure Services: 407-905-3180",
-      "url": "https://www.ocoee.org/171/Adult-Programs",
-      "skill_level": "All Levels",
-      "gym_type": "League",
-      "net_height": "Co-ed",
-      "price": null,
-      "image": null
-    },
-    {
       "uid": "Ocoee_Open_Gym_Volleyball-Open_Gym_Volleyball-2026-12-01T20:15:00",
       "club": "Ocoee Open Gym Volleyball",
       "title": "Open Gym Volleyball",
@@ -5850,6 +5831,25 @@
       "skill_level": "All Levels",
       "gym_type": "Open Gym",
       "net_height": "Men's, Co-ed",
+      "price": null,
+      "image": null
+    },
+    {
+      "uid": "ocoee_coed_league-season-tbd-placeholder",
+      "club": "Ocoee Coed League",
+      "title": "Co-Ed Volleyball League (season dates TBD)",
+      "start": "2026-12-02T18:30:00",
+      "end": null,
+      "all_day": false,
+      "location": "Jim Beech Recreation Center",
+      "address": null,
+      "lat": 28.5867689,
+      "lng": -81.5196927,
+      "description": "The Co-ed Volleyball League will feature a 7-game regular season, followed by playoffs for qualifying teams. Games are played on Tuesday nights at 6:30 pm, 7:30 pm, and 8:30 pm. Upcoming league season dates will be announced. Games are played at Jim Beech Recreation Center. Players must be at least 18 years old to participate. Volleyball Participation Waiver Required. If interested, please email Alex Gonzalez or call Parks and Leisure Services at 407-905-3180 .\n\nVolleyball Participation Waiver: https://ocoee-recreation-parks-and-rec.app.transform.civicplus.com/forms/35724\n\nEmail contact: agonzalez@ocoee.org\n\nCall Parks and Recreation Leisure Services: 407-905-3180",
+      "url": "https://www.ocoee.org/171/Adult-Programs",
+      "skill_level": "All Levels",
+      "gym_type": "League",
+      "net_height": "Co-ed",
       "price": null,
       "image": null
     },
@@ -6307,6 +6307,25 @@
       "gym_type": "Tournament",
       "net_height": "Men's, Co-ed",
       "price": 5500.0,
+      "image": null
+    },
+    {
+      "uid": "Volleyball_Life-PBOVA__Men's_2's_and_4's_December_12th!_BB_and_A_DIVISION_GRASS_AND_BEACH-2026-12-12T00:00:00",
+      "club": "Volleyball Life",
+      "title": "PBOVA  Men's 2's and 4's December 12th! BB and A DIVISION GRASS AND BEACH",
+      "start": "2026-12-12T00:00:00",
+      "end": "2026-12-14T00:00:00",
+      "all_day": true,
+      "location": "Greenacres Freedom Park Beach Courts",
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "description": "Tournament \u00b7 Adults \u00b7 Beach/Grass \u00b7 2s/4s",
+      "url": "https://volleyballlife.com/event/43087",
+      "skill_level": "A/AA, B/BB",
+      "gym_type": "Tournament",
+      "net_height": "Men's",
+      "price": null,
       "image": null
     },
     {
@@ -6971,25 +6990,6 @@
       "skill_level": "All Levels",
       "gym_type": "Open Gym",
       "net_height": "Men's, Co-ed",
-      "price": null,
-      "image": null
-    },
-    {
-      "uid": "Volleyball_Life-Jax_Scene_New_Years_Beach_Coed_4s-2027-01-02T20:26:00",
-      "club": "Volleyball Life",
-      "title": "Jax Scene New Years Beach Coed 4s",
-      "start": "2027-01-02T20:26:00",
-      "end": "2027-01-03T20:26:00",
-      "all_day": true,
-      "location": "Jax Scene courts",
-      "address": null,
-      "lat": null,
-      "lng": null,
-      "description": "Tournament \u00b7 Adults \u00b7 Grass \u00b7 4s",
-      "url": "https://volleyballlife.com/events?ageCat=adult&addr=Orlando,+FL,+USA&ll=28.5383832,-81.3789269&dist=200",
-      "skill_level": "All Levels",
-      "gym_type": "Tournament",
-      "net_height": "Co-ed",
       "price": null,
       "image": null
     },
@@ -9214,6 +9214,25 @@
       "gym_type": "Tournament",
       "net_height": "Men's, Co-ed",
       "price": null,
+      "image": null
+    },
+    {
+      "uid": "WPVC-Friday_Nights_at_WPVC-2027-10-02T20:00:00",
+      "club": "WPVC",
+      "title": "Friday Nights at WPVC",
+      "start": "2027-10-02T20:00:00",
+      "end": "2027-10-02T22:30:00",
+      "all_day": false,
+      "location": "Winter Park Volleyball Club Summer Adult Open Gym",
+      "address": "2603 Ace Rd, Orlando, FL 32792",
+      "lat": 28.5884872,
+      "lng": -81.4141018,
+      "description": "Summer Adult Open Gym",
+      "url": "https://www.wpvc.org/programs/adults",
+      "skill_level": "All Levels",
+      "gym_type": "Open Gym",
+      "net_height": "Men's, Co-ed",
+      "price": 8.0,
       "image": null
     }
   ]
