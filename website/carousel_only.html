@@ -1858,6 +1858,13 @@
     evs.forEach(function (ev) {
       eventDays(ev).forEach(function (k) { (map[k] = map[k] || []).push(ev); });
     });
+    // GOVC's own events lead every day (grid, week, list); the sort is
+    // stable, so everything else keeps its existing order.
+    Object.keys(map).forEach(function (k) {
+      map[k].sort(function (a, b) {
+        return (b.club === CAROUSEL_CLUB) - (a.club === CAROUSEL_CLUB);
+      });
+    });
     return map;
   }
 
