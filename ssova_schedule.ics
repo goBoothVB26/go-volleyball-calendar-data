@@ -236,4 +236,16 @@ DESCRIPTION:Tournament · Adults · Beach · 4s\n\nMore info: https://ssov
 LOCATION:Gulfport Beach Courts
 URL:https://ssova.volleyballlife.com/event/42514
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SSOVA] SSOVA Adults & Juniors AVP ECC/WCC QUALIFIER & USAV Region
+ al Qualifier\, Beach Volleyball Tournament- BRQ
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270419
+UID:SSOVA-SSOVA_Adults_&_Juniors_AVP_ECC/WCC_QUALIFIER_&_USAV_Regional_Qua
+ lifier\,_Beach_Volleyball_Tournament-_BRQ-2027-04-17T20:26:00
+DESCRIPTION:Tournament · Adults & Juniors · Beach · 2s\n\nMore info: ht
+ tps://ssova.volleyballlife.com/event/42606
+LOCATION:Upham Beach Park- St. Pete Beach
+URL:https://ssova.volleyballlife.com/event/42606
+END:VEVENT
 END:VCALENDAR
