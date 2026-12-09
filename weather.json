@@ -1,26 +1,26 @@
 {
-  "generated": "2026-12-08T19:54:07",
+  "generated": "2026-12-09T04:26:59",
   "days": [
     {
       "date": "2026-12-08",
-      "high": 76,
+      "high": 78,
       "low": 67,
       "code": 3,
       "category": "overcast"
     },
     {
       "date": "2026-12-09",
-      "high": 72,
-      "low": 65,
+      "high": 80,
+      "low": 66,
       "code": 3,
       "category": "overcast"
     },
     {
       "date": "2026-12-10",
-      "high": 74,
+      "high": 71,
       "low": 61,
-      "code": 61,
-      "category": "rain"
+      "code": 51,
+      "category": "drizzle"
     },
     {
       "date": "2026-12-11",
@@ -47,15 +47,15 @@
       "date": "2026-12-14",
       "high": 78,
       "low": 69,
-      "code": 96,
+      "code": 95,
       "category": "storm"
     },
     {
       "date": "2026-12-15",
       "high": 73,
       "low": 63,
-      "code": 95,
-      "category": "storm"
+      "code": 82,
+      "category": "rain"
     }
   ]
 }
