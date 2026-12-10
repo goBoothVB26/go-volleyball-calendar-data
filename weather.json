@@ -1,61 +1,61 @@
 {
-  "generated": "2026-12-09T22:54:21",
+  "generated": "2026-12-10T16:06:55",
   "days": [
     {
-      "date": "2026-12-09",
-      "high": 79,
-      "low": 66,
-      "code": 53,
-      "category": "drizzle"
-    },
-    {
       "date": "2026-12-10",
-      "high": 74,
-      "low": 55,
-      "code": 55,
-      "category": "drizzle"
+      "high": 76,
+      "low": 56,
+      "code": 65,
+      "category": "rain"
     },
     {
       "date": "2026-12-11",
-      "high": 66,
-      "low": 45,
-      "code": 0,
-      "category": "clear"
+      "high": 56,
+      "low": 44,
+      "code": 3,
+      "category": "overcast"
     },
     {
       "date": "2026-12-12",
       "high": 73,
-      "low": 53,
-      "code": 0,
-      "category": "clear"
+      "low": 42,
+      "code": 3,
+      "category": "overcast"
     },
     {
       "date": "2026-12-13",
-      "high": 76,
-      "low": 62,
-      "code": 82,
-      "category": "rain"
+      "high": 77,
+      "low": 65,
+      "code": 95,
+      "category": "storm"
     },
     {
       "date": "2026-12-14",
       "high": 78,
-      "low": 61,
+      "low": 68,
       "code": 96,
       "category": "storm"
     },
     {
       "date": "2026-12-15",
-      "high": 64,
-      "low": 52,
+      "high": 68,
+      "low": 50,
       "code": 51,
       "category": "drizzle"
     },
     {
       "date": "2026-12-16",
-      "high": 62,
-      "low": 48,
-      "code": 0,
-      "category": "clear"
+      "high": 60,
+      "low": 46,
+      "code": 3,
+      "category": "overcast"
+    },
+    {
+      "date": "2026-12-17",
+      "high": 66,
+      "low": 50,
+      "code": 3,
+      "category": "overcast"
     }
   ]
 }
