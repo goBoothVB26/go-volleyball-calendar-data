@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T06:52:03",
+  "generated": "2026-12-12T23:30:34",
   "events": [
     {
       "uid": "NAGVA-San_Francisco_Red,_White_&_Blue_Ball_13-2024-07-05T00:00:00",
@@ -7089,6 +7089,25 @@
       "image": null
     },
     {
+      "uid": "Volleyball_Life-New_Years_Indoor_Tournament-2027-01-02T20:26:00",
+      "club": "Volleyball Life",
+      "title": "New Years Indoor Tournament",
+      "start": "2027-01-02T20:26:00",
+      "end": "2027-01-03T20:26:00",
+      "all_day": true,
+      "location": "Team Kiwi Volleyball Club",
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "description": "Tournament \u00b7 Adults \u00b7 Indoor \u00b7 6s",
+      "url": "https://volleyballlife.com/event/43218",
+      "skill_level": "All Levels",
+      "gym_type": "Tournament",
+      "net_height": "Men's, Co-ed",
+      "price": null,
+      "image": null
+    },
+    {
       "uid": "Meadow_Woods_Recreation_Center-Adult_Volleyball_Member_Time-2027-01-03T15:00:00",
       "club": "Meadow Woods Recreation Center",
       "title": "Adult Volleyball Member Time",
@@ -7598,25 +7617,6 @@
       "skill_level": "All Levels",
       "gym_type": "Tournament",
       "net_height": "Women's, Co-ed",
-      "price": null,
-      "image": null
-    },
-    {
-      "uid": "Volleyball_Life-Copa_Del_Sur_-_UCF_Club_Vs_Club_Fundraiser-2027-01-23T20:26:00",
-      "club": "Volleyball Life",
-      "title": "Copa Del Sur - UCF Club Vs Club Fundraiser",
-      "start": "2027-01-23T20:26:00",
-      "end": "2027-01-24T20:26:00",
-      "all_day": true,
-      "location": "Trotters Park",
-      "address": "2701 Lee Rd, Orlando, FL 32789",
-      "lat": 28.6033012,
-      "lng": -81.4074116,
-      "description": "Tournament \u00b7 Adults \u00b7 Grass \u00b7 4s",
-      "url": "https://volleyballlife.com/event/43113",
-      "skill_level": "All Levels",
-      "gym_type": "Tournament",
-      "net_height": "Men's, Co-ed",
       "price": null,
       "image": null
     },
