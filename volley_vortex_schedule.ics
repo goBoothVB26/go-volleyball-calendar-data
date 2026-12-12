@@ -14,16 +14,6 @@ LOCATION:Trotwood Park
 URL:https://volleyvortex.volleyballlife.com/events
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Volley Vortex] Love in Volley
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
-UID:Volley_Vortex-Love_in_Volley-2027-02-20T20:26:00
-DESCRIPTION:Tournament · Adults · Grass · 4s\n\nMore info: https://voll
- eyvortex.volleyballlife.com/events
-LOCATION:Trotters Park
-URL:https://volleyvortex.volleyballlife.com/events
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[Volley Vortex] 4s Grass Tournament: Spring Slamdown '27
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
@@ -61,6 +51,18 @@ DTEND;VALUE=DATE:20261214
 UID:Volley_Vortex-Holiday_Madness_Showdown-2026-12-12T00:00:00
 DESCRIPTION:Tournament · Adults · Grass · 4s\n\nMore info: https://voll
  eyvortex.volleyballlife.com/events
+LOCATION:Trotters Park
+URL:https://volleyvortex.volleyballlife.com/events
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Volley Vortex] Double Up\, Triple Down | M/W Classic | Love in Vo
+ lley
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270222
+UID:Volley_Vortex-Double_Up\,_Triple_Down_|_M/W_Classic_|_Love_in_Volley-2
+ 027-02-20T20:26:00
+DESCRIPTION:Tournament · Adults · Grass · 2s/3s\n\nMore info: https://v
+ olleyvortex.volleyballlife.com/events
 LOCATION:Trotters Park
 URL:https://volleyvortex.volleyballlife.com/events
 END:VEVENT
