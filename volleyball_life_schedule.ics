@@ -538,18 +538,6 @@ URL:https://volleyballlife.com/events?ageCat=adult&addr=Orlando,+FL,+USA&l
  l=28.5383832,-81.3789269&dist=200
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Volleyball Life] Jax Indoor Coed 6s(2 girl min)
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
-UID:Volleyball_Life-Jax_Indoor_Coed_6s(2_girl_min)-2027-01-23T20:26:00
-DESCRIPTION:Tournament · Adults · Indoor · 6s\n\nMore info: https://vol
- leyballlife.com/events?ageCat=adult&addr=Orlando\,+FL\,+USA&ll=28.5383832
- \,-81.3789269&dist=200
-LOCATION:The Net
-URL:https://volleyballlife.com/events?ageCat=adult&addr=Orlando,+FL,+USA&l
- l=28.5383832,-81.3789269&dist=200
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[Volleyball Life] Copa Del Sur - UCF Club Vs Club Fundraiser
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
@@ -570,5 +558,17 @@ DESCRIPTION:Tournament · Adults · Indoor · 6s\n\nMore info: https://vol
  leyballlife.com/event/43292
 LOCATION:Team Kiwi Volleyball Club
 URL:https://volleyballlife.com/event/43292
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Volleyball Life] Jax Indoor Coed 4s(2 girl min)
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+UID:Volleyball_Life-Jax_Indoor_Coed_4s(2_girl_min)-2027-01-23T20:26:00
+DESCRIPTION:Tournament · Adults · Indoor · 4s\n\nMore info: https://vol
+ leyballlife.com/events?ageCat=adult&addr=Orlando\,+FL\,+USA&ll=28.5383832
+ \,-81.3789269&dist=200
+LOCATION:The Net
+URL:https://volleyballlife.com/events?ageCat=adult&addr=Orlando,+FL,+USA&l
+ l=28.5383832,-81.3789269&dist=200
 END:VEVENT
 END:VCALENDAR
