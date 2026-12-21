@@ -165,6 +165,17 @@ def flatten_rich_text(el) -> Optional[str]:
     return text or None
 
 
+def _is_sessions_table(el) -> bool:
+    """A /classes/ detail page lists its dated sessions in a div.mod
+    ("Select Name Price # Details Date/Time Instructor ..." plus one row
+    per date). It is far longer than any real write-up, so without this
+    check it wins the largest-.mod contest and the raw table text ends
+    up as the event description."""
+    return bool(el.select_one(".program-row")) or bool(
+        re.match(r"select\s+name\s+price", el.get_text(" ", strip=True), re.I)
+    )
+
+
 def extract_rich_description(soup) -> Optional[str]:
     """Full program description from a LeagueApps program detail page.
 
@@ -189,6 +200,7 @@ def extract_rich_description(soup) -> Optional[str]:
     candidates = [
         el for el in candidates
         if not any(m in el.get_text(" ", strip=True).lower() for m in _REG_MARKERS)
+        and not _is_sessions_table(el)
     ]
     if not candidates:
         return None
