@@ -10,6 +10,7 @@ from .cache import (
     backup_past_events,
     load_archive,
     load_cache,
+    scrub_sessions_table,
     merge,
     prune_before,
     restore_from_archive,
@@ -45,6 +46,10 @@ def run(
             print(f"--purge-club: no cache entry named {slug!r}", file=sys.stderr)
         else:
             print(f"Purged {len(dropped)} cached events for {slug} (will be re-scraped fresh)")
+
+    scrubbed = scrub_sessions_table(cache) + scrub_sessions_table(archive)
+    if scrubbed:
+        print(f"Cleaned the sessions-table dump out of {scrubbed} cached event description(s)")
 
     # Restore any past events missing from the live cache (e.g. it was
     # deleted on purpose to force a full re-scrape/re-tag) from the

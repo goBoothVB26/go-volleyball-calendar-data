@@ -40,6 +40,7 @@ always finds the same cache/archive.
 """
 
 import json
+import re
 from datetime import datetime
 from pathlib import Path
 from typing import Any
@@ -165,6 +166,31 @@ def backup_past_events(
         started = datetime.strptime(event_dict["start"], DATETIME_FMT)
         if started <= now:
             archived[uid] = event_dict
+
+
+_SESSIONS_DUMP_RE = re.compile(r"^Select\s+Name\s+Price")
+
+
+def scrub_sessions_table(cache: dict[str, dict[str, dict]]) -> int:
+    """Clean past events saved while a class page's raw sessions table
+    ("Select Name Price # Details Date/Time Instructor ...") was being
+    scraped as their description: keep only the trailing "Season: ..."
+    block, and recover the fee (all rows share one price). Past events
+    are never re-scraped, so they'd otherwise keep that dump forever.
+    Returns how many were cleaned; safe to delete once it reports 0."""
+    cleaned = 0
+    for events in cache.values():
+        for e in events.values():
+            desc = e.get("description") or ""
+            if not _SESSIONS_DUMP_RE.match(desc):
+                continue
+            fee = re.search(r"\$\s*(\d+(?:\.\d+)?)", desc)
+            if fee and not e.get("price"):
+                e["price"] = float(fee.group(1))
+            last = desc.rsplit("\n\n", 1)[-1]
+            e["description"] = last if last.startswith("Season:") else None
+            cleaned += 1
+    return cleaned
 
 
 def prune_before(cache: dict[str, dict[str, dict]], cutoff: datetime) -> int:
