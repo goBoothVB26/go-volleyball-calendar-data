@@ -248,4 +248,17 @@ DESCRIPTION:Tournament · Adults & Juniors · Beach · 2s\n\nMore info: ht
 LOCATION:Upham Beach Park- St. Pete Beach
 URL:https://ssova.volleyballlife.com/event/42137
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SSOVA] SSOVA CINCO DE MAYO THEME Adults & Juniors AVP ECC/WCC QUA
+ LIFIER & USAV Regional Qualifier\, Beach Volleyball Tournament- BRQ
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270503
+UID:SSOVA-SSOVA_CINCO_DE_MAYO_THEME_Adults_&_Juniors_AVP_ECC/WCC_QUALIFIER
+ _&_USAV_Regional_Qualifier\,_Beach_Volleyball_Tournament-_BRQ-2027-05-01T2
+ 0:26:00
+DESCRIPTION:Tournament · Adults & Juniors · Beach · 2s\n\nMore info: ht
+ tps://ssova.volleyballlife.com/event/42446
+LOCATION:Upham Beach Park- St. Pete Beach
+URL:https://ssova.volleyballlife.com/event/42446
+END:VEVENT
 END:VCALENDAR
