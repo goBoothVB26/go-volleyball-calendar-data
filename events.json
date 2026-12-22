@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T22:49:01",
+  "generated": "2026-12-22T01:58:09",
   "events": [
     {
       "uid": "NAGVA-San_Francisco_Red,_White_&_Blue_Ball_13-2024-07-05T00:00:00",
@@ -6712,7 +6712,7 @@
       "uid": "ocoee_coed_league-season-tbd-placeholder",
       "club": "Ocoee Coed League",
       "title": "Co-Ed Volleyball League (season dates TBD)",
-      "start": "2026-12-21T18:30:00",
+      "start": "2026-12-22T18:30:00",
       "end": null,
       "all_day": false,
       "location": "Jim Beech Recreation Center",
@@ -7393,6 +7393,25 @@
       "image": null
     },
     {
+      "uid": "Volleyball_Life-Boxi_Classic_Jan_16/17-2027-01-16T20:26:00",
+      "club": "Volleyball Life",
+      "title": "Boxi Classic Jan 16/17",
+      "start": "2027-01-16T20:26:00",
+      "end": "2027-01-18T20:26:00",
+      "all_day": true,
+      "location": "Boxi Park",
+      "address": null,
+      "lat": 28.3731892,
+      "lng": -81.2781646,
+      "description": "Tournament \u00b7 Adults \u00b7 Beach \u00b7 2s",
+      "url": "https://volleyballlife.com/event/43367",
+      "skill_level": "All Levels",
+      "gym_type": "Tournament",
+      "net_height": "Men's, Co-ed",
+      "price": null,
+      "image": null
+    },
+    {
       "uid": "SSOVA-SSOVA_Jan_16/17_Adults_&_Juniors_AVP_ECC/WCC_QUALIFIER_&_USAV_Regional_Qualifier,_Beach_Volleyball_Tournament-_BRQ-2027-01-16T20:26:00",
       "club": "SSOVA",
       "title": "SSOVA Jan 16/17 Adults & Juniors AVP ECC/WCC QUALIFIER & USAV Regional Qualifier, Beach Volleyball Tournament- BRQ",
@@ -7769,25 +7788,6 @@
       "skill_level": "All Levels",
       "gym_type": "Open Gym",
       "net_height": "Men's, Co-ed",
-      "price": null,
-      "image": null
-    },
-    {
-      "uid": "Volleyball_Life-PBOVA__Men's_2's_and_4's_January_30th_-_31st!_BB_and_A_DIVISION_GRASS_AND_BEACH-2027-01-30T20:26:00",
-      "club": "Volleyball Life",
-      "title": "PBOVA  Men's 2's and 4's January 30th - 31st! BB and A DIVISION GRASS AND BEACH",
-      "start": "2027-01-30T20:26:00",
-      "end": "2027-02-01T20:26:00",
-      "all_day": true,
-      "location": "Greenacres Freedom Park Beach Courts",
-      "address": null,
-      "lat": null,
-      "lng": null,
-      "description": "Tournament \u00b7 Adults \u00b7 Beach/Grass \u00b7 2s/4s",
-      "url": "https://volleyballlife.com/event/43087",
-      "skill_level": "A/AA, B/BB",
-      "gym_type": "Tournament",
-      "net_height": "Men's",
       "price": null,
       "image": null
     },
