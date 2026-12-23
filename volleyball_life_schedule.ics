@@ -601,4 +601,15 @@ DESCRIPTION:Tournament · Adults · Beach · 2s\n\nMore info: https://voll
 LOCATION:Boxi Park
 URL:https://volleyballlife.com/event/43367
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Volleyball Life] 2027 Winter Beach tournament #4 $12000 payout
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270111
+UID:Volleyball_Life-2027_Winter_Beach_tournament_#4_$12000_payout-2027-01-
+ 09T20:26:00
+DESCRIPTION:Tournament · Adults & Juniors · Beach · 2s\n\nMore info: ht
+ tps://volleyballlife.com/event/43392
+LOCATION:Hickory Point
+URL:https://volleyballlife.com/event/43392
+END:VEVENT
 END:VCALENDAR

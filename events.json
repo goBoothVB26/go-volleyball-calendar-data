@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T15:30:56",
+  "generated": "2026-12-23T23:56:14",
   "events": [
     {
       "uid": "NAGVA-San_Francisco_Red,_White_&_Blue_Ball_13-2024-07-05T00:00:00",
@@ -7200,6 +7200,25 @@
       "gym_type": "Open Gym",
       "net_height": "Men's, Co-ed",
       "price": null,
+      "image": null
+    },
+    {
+      "uid": "Volleyball_Life-2027_Winter_Beach_tournament_#4_$12000_payout-2027-01-09T20:26:00",
+      "club": "Volleyball Life",
+      "title": "2027 Winter Beach tournament #4 $12000 payout",
+      "start": "2027-01-09T20:26:00",
+      "end": "2027-01-11T20:26:00",
+      "all_day": true,
+      "location": "Hickory Point",
+      "address": null,
+      "lat": 28.7445983,
+      "lng": -81.7673551,
+      "description": "Tournament \u00b7 Adults & Juniors \u00b7 Beach \u00b7 2s",
+      "url": "https://volleyballlife.com/event/43392",
+      "skill_level": "All Levels",
+      "gym_type": "Tournament",
+      "net_height": "Men's, Co-ed",
+      "price": 1200.0,
       "image": null
     },
     {
