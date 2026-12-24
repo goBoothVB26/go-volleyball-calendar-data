@@ -1,59 +1,59 @@
 {
-  "generated": "2026-12-24T08:01:30",
+  "generated": "2026-12-24T15:24:40",
   "days": [
     {
       "date": "2026-12-24",
       "high": 79,
-      "low": 50,
-      "code": 61,
+      "low": 52,
+      "code": 82,
       "category": "rain"
     },
     {
       "date": "2026-12-25",
-      "high": 50,
-      "low": 39,
+      "high": 52,
+      "low": 37,
       "code": 3,
       "category": "overcast"
     },
     {
       "date": "2026-12-26",
       "high": 72,
-      "low": 46,
+      "low": 36,
       "code": 3,
       "category": "overcast"
     },
     {
       "date": "2026-12-27",
-      "high": 73,
-      "low": 57,
+      "high": 72,
+      "low": 58,
       "code": 3,
       "category": "overcast"
     },
     {
       "date": "2026-12-28",
       "high": 70,
-      "low": 51,
-      "code": 2,
-      "category": "partly_cloudy"
+      "low": 52,
+      "code": 0,
+      "category": "clear"
     },
     {
       "date": "2026-12-29",
-      "high": 63,
-      "low": 52,
+      "high": 67,
+      "low": 56,
       "code": 3,
       "category": "overcast"
     },
     {
       "date": "2026-12-30",
-      "high": 61,
-      "low": 49,
+      "high": 62,
+      "low": 50,
       "code": 3,
       "category": "overcast"
     },
     {
       "date": "2026-12-31",
-      "high": 66,
-      "low": 50,
+      "high": 65,
+      "low": 49,
       "code": 2,
       "category": "partly_cloudy"
     }
