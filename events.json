@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T14:57:38",
+  "generated": "2026-12-27T23:24:21",
   "events": [
     {
       "uid": "NAGVA-San_Francisco_Red,_White_&_Blue_Ball_13-2024-07-05T00:00:00",
@@ -7222,6 +7222,25 @@
       "image": null
     },
     {
+      "uid": "Volleyball_Life-Beast_Coast_Volleyball_Coed_4\u2019s__(One_girl_minimum)-2027-01-09T20:26:00",
+      "club": "Volleyball Life",
+      "title": "Beast Coast Volleyball Coed 4\u2019s  (One girl minimum)",
+      "start": "2027-01-09T20:26:00",
+      "end": "2027-01-10T20:26:00",
+      "all_day": true,
+      "location": "Kenly Park",
+      "address": null,
+      "lat": 27.9698629,
+      "lng": -82.3807216,
+      "description": "Tournament \u00b7 Adults \u00b7 Grass \u00b7 4s",
+      "url": "https://volleyballlife.com/events?ageCat=adult&addr=Orlando,+FL,+USA&ll=28.5383832,-81.3789269&dist=200",
+      "skill_level": "All Levels",
+      "gym_type": "Tournament",
+      "net_height": "Women's, Co-ed",
+      "price": null,
+      "image": null
+    },
+    {
       "uid": "SSOVA-SSOVA_Jan_9/10_Adults_&_Juniors_AVP_ECC/WCC_QUALIFIER_&_USAV_Regional_Qualifier,_Beach_Volleyball_Tournament-_BRQ-2027-01-09T20:26:00",
       "club": "SSOVA",
       "title": "SSOVA Jan 9/10 Adults & Juniors AVP ECC/WCC QUALIFIER & USAV Regional Qualifier, Beach Volleyball Tournament- BRQ",
@@ -7709,25 +7728,6 @@
       "lng": null,
       "description": "Tournament \u00b7 Adults \u00b7 Beach \u00b7 3s",
       "url": "https://volleyballlife.com/event/43130",
-      "skill_level": "All Levels",
-      "gym_type": "Tournament",
-      "net_height": "Men's, Co-ed",
-      "price": null,
-      "image": null
-    },
-    {
-      "uid": "Volleyball_Life-Icebreaker-2027-01-23T20:26:00",
-      "club": "Volleyball Life",
-      "title": "Icebreaker",
-      "start": "2027-01-23T20:26:00",
-      "end": "2027-01-24T20:26:00",
-      "all_day": true,
-      "location": "Greenbrook Park",
-      "address": null,
-      "lat": 28.639376,
-      "lng": -81.4280016,
-      "description": "Tournament \u00b7 Adults \u00b7 Grass \u00b7 3s",
-      "url": "https://volleyballlife.com/event/43225",
       "skill_level": "All Levels",
       "gym_type": "Tournament",
       "net_height": "Men's, Co-ed",
