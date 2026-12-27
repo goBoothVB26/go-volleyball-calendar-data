@@ -1,61 +1,61 @@
 {
-  "generated": "2026-12-27T07:57:44",
+  "generated": "2026-12-27T14:57:38",
   "days": [
     {
       "date": "2026-12-27",
-      "high": 70,
-      "low": 52,
-      "code": 51,
-      "category": "drizzle"
+      "high": 72,
+      "low": 56,
+      "code": 65,
+      "category": "rain"
     },
     {
       "date": "2026-12-28",
-      "high": 53,
-      "low": 48,
+      "high": 57,
+      "low": 49,
       "code": 3,
       "category": "overcast"
     },
     {
       "date": "2026-12-29",
-      "high": 65,
-      "low": 50,
+      "high": 64,
+      "low": 47,
       "code": 3,
       "category": "overcast"
     },
     {
       "date": "2026-12-30",
-      "high": 64,
+      "high": 63,
       "low": 48,
       "code": 3,
       "category": "overcast"
     },
     {
       "date": "2026-12-31",
-      "high": 68,
-      "low": 50,
+      "high": 71,
+      "low": 51,
       "code": 0,
       "category": "clear"
     },
     {
       "date": "2027-01-01",
-      "high": 71,
-      "low": 53,
+      "high": 73,
+      "low": 56,
       "code": 3,
       "category": "overcast"
     },
     {
       "date": "2027-01-02",
-      "high": 73,
-      "low": 55,
-      "code": 3,
-      "category": "overcast"
+      "high": 74,
+      "low": 56,
+      "code": 2,
+      "category": "partly_cloudy"
     },
     {
       "date": "2027-01-03",
-      "high": 72,
+      "high": 74,
       "low": 58,
-      "code": 51,
-      "category": "drizzle"
+      "code": 3,
+      "category": "overcast"
     }
   ]
 }
