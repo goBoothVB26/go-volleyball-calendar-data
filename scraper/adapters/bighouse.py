@@ -25,6 +25,7 @@ Two Weebly pages, both scraped on every run:
 """
 
 import re
+import sys
 from datetime import date, datetime, time, timedelta
 
 from dateutil import parser as dateparser
@@ -173,16 +174,22 @@ def _parse_team_fee(headers: list[str], rows) -> float | None:
 
 class BigHouseOpenGymAdapter(ClubAdapter):
     club_name = "Big House Open Gym"
-    schedule_url = "https://www.bighouseusa.com/store/p228/Big_House_Volleyball_Open_Gym_-_Pick_Your_Date.html"
+    schedule_url = "https://www.bighouseusa.com/store/p233/BigHouseAdultVolleyball_OpenGym.html"
 
     def scrape(self) -> list[Event]:
-        events = self._scrape_open_gym()
-        try:
-            events.extend(self._scrape_league())
-        except Exception:
-            # The league page is a second, unrelated scrape -- a layout
-            # change or outage there shouldn't cost us the Open Gym dates.
-            pass
+        # Two unrelated pages: one breaking (moved URL, layout change)
+        # shouldn't cost us the other's events. Only fail the adapter
+        # when neither page produced anything.
+        events: list[Event] = []
+        errors: list[Exception] = []
+        for scrape_page in (self._scrape_open_gym, self._scrape_league):
+            try:
+                events.extend(scrape_page())
+            except Exception as exc:
+                print(f"[{self.club_name}] {scrape_page.__name__} failed: {exc}", file=sys.stderr)
+                errors.append(exc)
+        if errors and not events:
+            raise errors[0]
         return events
 
     def _scrape_open_gym(self) -> list[Event]:
