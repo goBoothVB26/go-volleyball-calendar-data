@@ -82,6 +82,13 @@ def _cell_lines(cell) -> list[str]:
     return [line.strip() for line in text.split("\n") if line.strip()]
 
 
+def _next_year(d: date) -> date:
+    try:
+        return d.replace(year=d.year + 1)
+    except ValueError:  # Feb 29 -> non-leap year
+        return d.replace(year=d.year + 1, day=28)
+
+
 def _parse_date_list(cell) -> list[date]:
     year = datetime.now().year
     days: list[date] = []
@@ -98,7 +105,7 @@ def _parse_date_list(cell) -> list[date]:
                 parsed = dateparser.parse(f"{month_name} {digits} {year}")
             except (ValueError, OverflowError):
                 continue
-            days.append(coerce_upcoming_year(parsed).date())
+            days.append(parsed.date())
     return days
 
 
@@ -111,7 +118,7 @@ def _parse_excluded_dates(cell) -> set[date]:
             parsed = dateparser.parse(f"{month_day} {year}")
         except (ValueError, OverflowError):
             continue
-        excluded.add(coerce_upcoming_year(parsed).date())
+        excluded.add(parsed.date())
     return excluded
 
 
@@ -251,6 +258,13 @@ class BigHouseOpenGymAdapter(ClubAdapter):
 
         play_dates = _parse_date_list(col0_cells[0])
         excluded = _parse_excluded_dates(col0_cells[1])
+        # The page gives no years and lists one season. Roll the WHOLE
+        # season to next year only once all of it is stale; rolling date
+        # by date (as coerce_upcoming_year does) pushed just a finished
+        # season's earliest dates a year out as phantom events.
+        if play_dates and max(play_dates) < date.today() - timedelta(days=60):
+            play_dates = [_next_year(d) for d in play_dates]
+            excluded = {_next_year(d) for d in excluded}
         match_times = _parse_scheduled_times(col0_cells[2])
         if not play_dates or not match_times:
             return events
