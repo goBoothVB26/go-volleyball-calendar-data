@@ -90,24 +90,12 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[SSOVA] SSOVA Adults & Juniors AVP ECC/WCC QUALIFIER & USAV Region
  al Qualifier\, Beach Volleyball Tournament- BRQ
-DTSTART;VALUE=DATE:20270227
-DTEND;VALUE=DATE:20270301
-UID:SSOVA-SSOVA_Adults_&_Juniors_AVP_ECC/WCC_QUALIFIER_&_USAV_Regional_Qua
- lifier\,_Beach_Volleyball_Tournament-_BRQ-2027-02-27T20:26:00
-DESCRIPTION:Tournament · Adults & Juniors · Beach · 2s\n\nMore info: ht
- tps://ssova.volleyballlife.com/event/42606
-LOCATION:Upham Beach Park- St. Pete Beach
-URL:https://ssova.volleyballlife.com/event/42606
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[SSOVA] SSOVA Adults & Juniors AVP ECC/WCC QUALIFIER & USAV Region
- al Qualifier\, Beach Volleyball Tournament- BRQ
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270308
 UID:SSOVA-SSOVA_Adults_&_Juniors_AVP_ECC/WCC_QUALIFIER_&_USAV_Regional_Qua
  lifier\,_Beach_Volleyball_Tournament-_BRQ-2027-03-06T20:26:00
-DESCRIPTION:Tournament · Adults & Juniors · Beach · 2s\n\nMore info: ht
- tps://ssova.volleyballlife.com/event/42606
+DESCRIPTION:Tournament · Adults & Juniors · Beach · 2s/3s/4s\n\nMore in
+ fo: https://ssova.volleyballlife.com/event/42606
 LOCATION:Anna Maria Island (Coquina Beach)
 URL:https://ssova.volleyballlife.com/event/42606
 END:VEVENT
@@ -144,8 +132,8 @@ DTEND;VALUE=DATE:20270208
 UID:SSOVA-SSOVA_VALENTINES_THEME_Adults_&_Juniors_AVP_ECC/WCC_QUALIFIER_&_
  USAV_Regional_Qualifier\,_Beach_Volleyball_Tournament-_BRQ-2027-02-06T20:2
  6:00
-DESCRIPTION:Tournament · Adults & Juniors · Beach · 2s\n\nMore info: ht
- tps://ssova.volleyballlife.com/events
+DESCRIPTION:Tournament · Adults & Juniors · Beach · 2s/3s/4s\n\nMore in
+ fo: https://ssova.volleyballlife.com/events
 LOCATION:Upham Beach Park- St. Pete Beach
 URL:https://ssova.volleyballlife.com/events
 END:VEVENT
@@ -182,8 +170,8 @@ DTEND;VALUE=DATE:20270405
 UID:SSOVA-SSOVA_SPACE/SCI-FI_THEME_Adults_&_Juniors_AVP_ECC/WCC_QUALIFIER_
  &_USAV_Regional_Qualifier\,_Beach_Volleyball_Tournament-_BRQ-2027-04-03T20
  :26:00
-DESCRIPTION:Tournament · Adults & Juniors · Beach · 2s\n\nMore info: ht
- tps://ssova.volleyballlife.com/events
+DESCRIPTION:Tournament · Adults & Juniors · Beach · 2s/3s/4s\n\nMore in
+ fo: https://ssova.volleyballlife.com/events
 LOCATION:Anna Maria Island: Manatee Beach
 URL:https://ssova.volleyballlife.com/events
 END:VEVENT
@@ -219,8 +207,8 @@ DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270419
 UID:SSOVA-SSOVA_Adults_&_Juniors_AVP_ECC/WCC_QUALIFIER_&_USAV_Regional_Qua
  lifier\,_Beach_Volleyball_Tournament-_BRQ-2027-04-17T20:26:00
-DESCRIPTION:Tournament · Adults & Juniors · Beach · 2s\n\nMore info: ht
- tps://ssova.volleyballlife.com/event/42606
+DESCRIPTION:Tournament · Adults & Juniors · Beach · 2s/3s/4s\n\nMore in
+ fo: https://ssova.volleyballlife.com/event/42606
 LOCATION:Upham Beach Park- St. Pete Beach
 URL:https://ssova.volleyballlife.com/event/42606
 END:VEVENT
@@ -260,5 +248,17 @@ DESCRIPTION:Tournament · Adults & Juniors · Beach · 2s\n\nMore info: ht
  tps://ssova.volleyballlife.com/event/42446
 LOCATION:Upham Beach Park- St. Pete Beach
 URL:https://ssova.volleyballlife.com/event/42446
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SSOVA] SSOVA Feb 27/28 Adults & Juniors AVP ECC/WCC QUALIFIER & U
+ SAV Regional Qualifier\, Beach Volleyball Tournament- BRQ
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270301
+UID:SSOVA-SSOVA_Feb_27/28_Adults_&_Juniors_AVP_ECC/WCC_QUALIFIER_&_USAV_Re
+ gional_Qualifier\,_Beach_Volleyball_Tournament-_BRQ-2027-02-27T20:26:00
+DESCRIPTION:Tournament · Adults & Juniors · Beach · 2s/3s/4s\n\nMore in
+ fo: https://ssova.volleyballlife.com/events
+LOCATION:Upham Beach Park- St. Pete Beach
+URL:https://ssova.volleyballlife.com/events
 END:VEVENT
 END:VCALENDAR

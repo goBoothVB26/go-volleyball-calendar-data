@@ -1,16 +1,16 @@
 {
-  "generated": "2026-12-29T08:56:56",
+  "generated": "2026-12-29T21:00:34",
   "days": [
     {
       "date": "2026-12-29",
-      "high": 59,
-      "low": 41,
-      "code": 0,
-      "category": "clear"
+      "high": 62,
+      "low": 43,
+      "code": 3,
+      "category": "overcast"
     },
     {
       "date": "2026-12-30",
-      "high": 56,
+      "high": 55,
       "low": 39,
       "code": 3,
       "category": "overcast"
@@ -18,7 +18,7 @@
     {
       "date": "2026-12-31",
       "high": 68,
-      "low": 50,
+      "low": 42,
       "code": 3,
       "category": "overcast"
     },
@@ -40,22 +40,22 @@
       "date": "2027-01-03",
       "high": 72,
       "low": 54,
-      "code": 0,
-      "category": "clear"
+      "code": 1,
+      "category": "mostly_clear"
     },
     {
       "date": "2027-01-04",
-      "high": 74,
-      "low": 57,
+      "high": 66,
+      "low": 58,
       "code": 3,
       "category": "overcast"
     },
     {
       "date": "2027-01-05",
-      "high": 76,
-      "low": 63,
-      "code": 53,
-      "category": "drizzle"
+      "high": 73,
+      "low": 62,
+      "code": 3,
+      "category": "overcast"
     }
   ]
 }
