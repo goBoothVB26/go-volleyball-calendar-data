@@ -18,7 +18,12 @@ on:
     # Every 6 hours (UTC). Orlando is UTC-4/-5, so this lands roughly
     # 2am/8am/2pm/8pm local. Edit the cron to taste.
     - cron: "0 2,8,14,20 * * *"
-  workflow_dispatch: {}   # "Run workflow" button for manual runs
+  workflow_dispatch:   # "Run workflow" button for manual runs
+    inputs:
+      purge_club:
+        description: "Optional: club slug whose cached events to wipe and re-scrape (e.g. aes_adult_volleyball_(usav,_florida))"
+        required: false
+        default: ""
 
 concurrency:
   group: update-calendar
@@ -65,7 +70,8 @@ jobs:
           # unset, that one adapter just skips itself (logs a warning,
           # contributes zero events) rather than failing the run.
           COMMUNITY_FEED_URL: ${{ secrets.COMMUNITY_FEED_URL }}
-        run: python -m scraper.main --output-dir .
+          PURGE_CLUB: ${{ inputs.purge_club }}
+        run: python -m scraper.main --output-dir . ${PURGE_CLUB:+--purge-club "$PURGE_CLUB"}
 
       - name: Commit updated data
         run: |
