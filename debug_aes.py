@@ -1,18 +1,29 @@
-import collections
-from scraper.adapters import aes
-def q(filt, top=100):
-    r = aes._get("/events", **{"$filter": filt, "$orderby": "startDate asc", "$top": top, "$skip": 0, "$count": "true"})
-    return r
-for label, f in [
-    ("ADULT upcoming, all states", "isPastEvent eq false and eventType/eventMetaType/description eq 'Adult Volleyball'"),
-    ("ADULT upcoming, FL", "isPastEvent eq false and eventType/eventMetaType/description eq 'Adult Volleyball' and address/state/abbreviation eq 'FL'"),
-    ("ADULT past, FL", "isPastEvent eq true and eventType/eventMetaType/description eq 'Adult Volleyball' and address/state/abbreviation eq 'FL'"),
-]:
+from scraper.fetch import fetch_static
+from scraper.adapters.bighouse import BigHouseOpenGymAdapter
+NEW = "https://www.bighouseusa.com/store/p233/BigHouseAdultVolleyball_OpenGym.html"
+OLD = "https://www.bighouseusa.com/store/p228/Big_House_Volleyball_Open_Gym_-_Pick_Your_Date.html"
+for u in (NEW, OLD):
+    print("=" * 80, "\n", u)
     try:
-        r = q(f); v = r["value"]
-        print(f"{label}: count={r.get('@odata.count')} returned={len(v)}")
-        print("   isAdult values:", collections.Counter(i["eventType"]["eventMetaType"]["isAdult"] for i in v))
-        print("   affiliations:", collections.Counter(i["affiliation"]["description"] for i in v), "| states:", collections.Counter(i["address"]["state"]["abbreviation"] for i in v).most_common(6))
-        for i in v[:4]: print("    ", i["eventId"], i["startDate"][:10], i["name"], "|", i["locationName"], "|", i["address"]["city"], i["address"]["state"]["abbreviation"], "|", aes.AESAdapter._min_division_fee(i["eventId"]))
+        s = fetch_static(u)
     except Exception as e:
-        print(label, "ERR", str(e)[:300])
+        print("FETCH ERROR:", str(e)[:200]); continue
+    print("title:", s.title.get_text(strip=True) if s.title else None)
+    groups = s.select("div[data-modifier-name]")
+    print("modifier groups:", [g.get("data-modifier-name") for g in groups])
+    d = s.select_one('div[data-modifier-name="Date"]')
+    print("Date group:", bool(d))
+    if d:
+        for c in d.select('input[type="checkbox"]'):
+            print("   ", repr(c.get("name")), "price", c.get("data-price"), "value", c.get("value"))
+    else:
+        print("--- body text ---"); print(s.get_text("\n", strip=True)[:2500])
+        print("--- inputs ---")
+        for i in s.select("input, select")[:30]: print("   ", i.name, dict(i.attrs))
+a = BigHouseOpenGymAdapter(); a.schedule_url = NEW
+try:
+    ev = a._scrape_open_gym()
+    print("ADAPTER w/ NEW URL:", len(ev), "events")
+    for e in ev[:25]: print("  ", e.start, e.end, e.title, e.price, e.url)
+except Exception as e:
+    print("ADAPTER ERROR", repr(e)[:300])

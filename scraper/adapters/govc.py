@@ -75,6 +75,12 @@ _DATE_RANGE_HINT_RE = re.compile(
     re.IGNORECASE,
 )
 
+# A session row named by date ("December 13", "July 5th @ College Park").
+_DATED_ROW_RE = re.compile(r"^(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+\d", re.IGNORECASE)
+
+# ISO date in a session row's date em ("2026-12-13 00:00:00.0 - ...").
+_ISO_DATE_RE = re.compile(r"(\d{4})-\d{2}-\d{2}")
+
 # A venue name in prose, e.g. "Come play grass with us at Cady Way Park"
 # -> "Cady Way Park". Used when a program has no structured location.
 _VENUE_RE = re.compile(
@@ -304,15 +310,30 @@ class GreaterOrlandoVolleyballClubAdapter(ClubAdapter):
             has_location = bool(li.select_one("dd.program-list-location a"))
             has_end_date = leagueapps.parse_date(leagueapps.parse_details(li).get("ends")) is not None
 
+            href = title_el["href"]
+            detail_url = (BASE_URL + href) if href.startswith("/") else href
+            program_title = title_el.get_text(strip=True)
+
             if has_time and has_location and has_end_date:
-                events.extend(self._parse_baseevent_li(li))
+                # A class whose detail page lists its real dated sessions
+                # ("December 13", ...) runs only on those dates -- the
+                # list page's "every Sunday until Ends:" pattern invents
+                # sessions (and wrong end times) the page never offers.
+                soup = self._detail_soup(detail_url)
+                rows = soup.select(".program-row .program-name") if soup else []
+                if rows and all(_DATED_ROW_RE.match(r.get_text(strip=True)) for r in rows):
+                    season = leagueapps.parse_details(li).get("season")
+                    blocks = [self._scrape_full_description(detail_url), f"Season: {season}" if season else None]
+                    events.extend(self._scrape_subprogram_detail(
+                        detail_url, program_title, soup=soup, li=li,
+                        base_description="\n\n".join(b for b in blocks if b) or None,
+                    ))
+                else:
+                    events.extend(self._parse_baseevent_li(li))
             else:
-                href = title_el["href"]
-                detail_url = (BASE_URL + href) if href.startswith("/") else href
                 # Append the iframe-transition param so fetch_static gets the
                 # server-rendered content instead of the empty React shell.
                 detail_url += "?ngmp_2023_iframe_transition=1"
-                program_title = title_el.get_text(strip=True)
                 events.extend(self._scrape_subprogram_detail(detail_url, program_title))
 
         return events
@@ -424,7 +445,9 @@ class GreaterOrlandoVolleyballClubAdapter(ClubAdapter):
             pass
         return None
 
-    def _scrape_subprogram_detail(self, url: str, program_title: str = "") -> list[Event]:
+    def _scrape_subprogram_detail(
+        self, url: str, program_title: str = "", soup=None, li=None, base_description: Optional[str] = None,
+    ) -> list[Event]:
         """Parse a class detail page that lists individual dated sessions
         as div.program-row rows.
 
@@ -444,7 +467,13 @@ class GreaterOrlandoVolleyballClubAdapter(ClubAdapter):
         """
         events: list[Event] = []
         year = datetime.now().year
-        soup = fetch_static(url)
+        if soup is None:
+            soup = fetch_static(url)
+        # Rows that carry no time or venue of their own inherit the list
+        # page entry's (when the caller passed it).
+        li_start, li_end = leagueapps.parse_time_range(li) if li is not None else (None, None)
+        li_loc_el = li.select_one("dd.program-list-location a") if li is not None else None
+        li_location = li_loc_el.get_text(strip=True) if li_loc_el else None
 
         # Session rows are titled by date ("July 5th @ College Park"), so
         # the gym type comes from the parent program's title instead
@@ -473,8 +502,12 @@ class GreaterOrlandoVolleyballClubAdapter(ClubAdapter):
             # and invent a phantom event dated whenever the scraper ran.
             if not re.search(r"\d", date_text):
                 continue
+            em_texts = [em.get_text(strip=True) for em in row.select(".col-4 em")]
+            # The row's own ISO date says which year the session is in.
+            iso = next((m for m in map(_ISO_DATE_RE.search, em_texts) if m), None)
+            row_year = int(iso.group(1)) if iso else year
             try:
-                event_date = dateparser.parse(f"{date_text} {year}", fuzzy=True)
+                event_date = dateparser.parse(f"{date_text} {row_year}", fuzzy=True)
             except (ValueError, OverflowError):
                 continue
             if event_date is None:
@@ -489,13 +522,12 @@ class GreaterOrlandoVolleyballClubAdapter(ClubAdapter):
                 # site actually removes the row.
                 continue
 
-            em_texts = [em.get_text(strip=True) for em in row.select(".col-4 em")]
             time_text = next((t for t in em_texts if _TIME_RANGE_RE.search(t)), "")
             location_candidates = [
                 t for t in em_texts
-                if t and t != time_text and not _DATE_RANGE_HINT_RE.search(t)
+                if t and t != time_text and not _DATE_RANGE_HINT_RE.search(t) and not _ISO_DATE_RE.search(t)
             ]
-            location = location_candidates[-1] if location_candidates else None
+            location = location_candidates[-1] if location_candidates else li_location
 
             price = None
             fee_el = row.select_one(".col-price .program-fee-amount")
@@ -513,16 +545,26 @@ class GreaterOrlandoVolleyballClubAdapter(ClubAdapter):
                 if name and name.upper() != "TBD":
                     instructor = f"Instructor: {name}"
 
-            start_time, end_time = _parse_time_range(time_text) if time_text else (None, None)
+            start_time, end_time = _parse_time_range(time_text) if time_text else (li_start, li_end)
+
+            # Skill level shown beside the season ("Novice" / "Fall 2026"):
+            # the .col-3 text that isn't the season label (those have a year).
+            level = next(
+                (t for t in (em.get_text(strip=True) for em in row.select(".program-details .col-3 em"))
+                 if t and not re.search(r"\d{4}", t)),
+                None,
+            )
+            description = "\n\n".join(b for b in (base_description, f"Level: {level}" if level else None, instructor) if b) or None
 
             events.append(
                 Event(
                     club=self.club_name,
-                    title=raw_name,
+                    # Date-named rows ("December 13") are all the same class.
+                    title=raw_name if "@" in raw_name or not program_title else program_title,
                     start=datetime.combine(event_date.date(), start_time) if start_time else event_date,
                     end=datetime.combine(event_date.date(), end_time) if end_time else None,
                     location=location,
-                    description=instructor,
+                    description=description,
                     url=url,
                     price=price,
                     gym_type=gym_type,

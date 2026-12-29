@@ -10,6 +10,7 @@ from .cache import (
     backup_past_events,
     load_archive,
     load_cache,
+    scrub_sessions_table,
     merge,
     prune_before,
     restore_from_archive,
@@ -46,6 +47,10 @@ def run(
         else:
             print(f"Purged {len(dropped)} cached events for {slug} (will be re-scraped fresh)")
 
+    scrubbed = scrub_sessions_table(cache) + scrub_sessions_table(archive)
+    if scrubbed:
+        print(f"Cleaned the sessions-table dump out of {scrubbed} cached event description(s)")
+
     # Restore any past events missing from the live cache (e.g. it was
     # deleted on purpose to force a full re-scrape/re-tag) from the
     # archive backup. Only past events are ever restored -- see
@@ -72,6 +77,12 @@ def run(
             except Exception as exc:  # one club failing shouldn't kill the run
                 print(f"[{adapter.club_name}] failed: {exc}", file=sys.stderr)
                 failed.append(adapter.club_name)
+                # A source outage must not erase the club from the calendar:
+                # keep showing its last-known events (merge() with nothing
+                # fresh keeps the whole cache). Its .ics is left as written.
+                for event in merge(slug, [], cache):
+                    event.skill_level = normalize_skill(event.skill_level)
+                    all_events.append(event)
                 continue
 
             # Health check: a successful scrape with 0 events, while the
