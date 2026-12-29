@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T21:47:58",
+  "generated": "2026-12-29T21:51:15",
   "events": [
     {
       "uid": "NAGVA-San_Francisco_Red,_White_&_Blue_Ball_13-2024-07-05T00:00:00",
@@ -10525,44 +10525,6 @@
       "gym_type": "Open Gym",
       "net_height": "Men's, Co-ed",
       "price": 8.0,
-      "image": null
-    },
-    {
-      "uid": "Big_House_Open_Gym-Big_House_League_Play-2027-10-20T18:30:00",
-      "club": "Big House Open Gym",
-      "title": "Big House League Play",
-      "start": "2027-10-20T18:30:00",
-      "end": "2027-10-20T21:00:00",
-      "all_day": false,
-      "location": "The Big House, Tavares, FL",
-      "address": "The Big House, Tavares, FL",
-      "lat": 28.7732462,
-      "lng": -81.7439027,
-      "description": "Important Dates: Early Bird Discount - CLOSED Rosters, Contracts, and Fees Captain must complete by deadline\nRegistration Fees: Sponsor Fee - $150 - separate Team Fee - (Includes up to 8 pre-paid players on Roster)\nFree Agents / Roster Size: Extra teammates beyond the 8 are welcome ... Free Agents & Adds each pay $70 until Sept 25\n\nImportant Dates: Registration Deadline - Oct 14 Rosters, Contracts, and Fees Captain must complete by Deadline\nRegistration Fees: Sponsor Fee - $150 - separate Team Fee - $640 (Includes up to 8 pre-paid players on Roster)\nFree Agents / Roster Size: Extra teammates beyond the 8 are welcome ... Free Agents & Adds pay $80/ea, or a prorated amount based on weeks remaining\n\nImportant Dates: Add/Drop Deadline - Nov 20 Contact the League Director if there are extenuating circumstances\nRegistration Fees: $3.00 Admin Fee per Add/Drop PLUS Free Agent fee (prorated amount determined by date)\nFree Agents / Roster Size: Works out to $3 plus $10/week remaining in the schedule",
-      "url": "https://www.bighouseusa.com/bighouseadultvolleyball.html",
-      "skill_level": "All Levels",
-      "gym_type": "League",
-      "net_height": "Men's, Co-ed",
-      "price": 640.0,
-      "image": null
-    },
-    {
-      "uid": "Big_House_Open_Gym-Big_House_League_Play-2027-10-27T18:30:00",
-      "club": "Big House Open Gym",
-      "title": "Big House League Play",
-      "start": "2027-10-27T18:30:00",
-      "end": "2027-10-27T21:00:00",
-      "all_day": false,
-      "location": "The Big House, Tavares, FL",
-      "address": "The Big House, Tavares, FL",
-      "lat": 28.7732462,
-      "lng": -81.7439027,
-      "description": "Important Dates: Early Bird Discount - CLOSED Rosters, Contracts, and Fees Captain must complete by deadline\nRegistration Fees: Sponsor Fee - $150 - separate Team Fee - (Includes up to 8 pre-paid players on Roster)\nFree Agents / Roster Size: Extra teammates beyond the 8 are welcome ... Free Agents & Adds each pay $70 until Sept 25\n\nImportant Dates: Registration Deadline - Oct 14 Rosters, Contracts, and Fees Captain must complete by Deadline\nRegistration Fees: Sponsor Fee - $150 - separate Team Fee - $640 (Includes up to 8 pre-paid players on Roster)\nFree Agents / Roster Size: Extra teammates beyond the 8 are welcome ... Free Agents & Adds pay $80/ea, or a prorated amount based on weeks remaining\n\nImportant Dates: Add/Drop Deadline - Nov 20 Contact the League Director if there are extenuating circumstances\nRegistration Fees: $3.00 Admin Fee per Add/Drop PLUS Free Agent fee (prorated amount determined by date)\nFree Agents / Roster Size: Works out to $3 plus $10/week remaining in the schedule",
-      "url": "https://www.bighouseusa.com/bighouseadultvolleyball.html",
-      "skill_level": "All Levels",
-      "gym_type": "League",
-      "net_height": "Men's, Co-ed",
-      "price": 640.0,
       "image": null
     }
   ]
