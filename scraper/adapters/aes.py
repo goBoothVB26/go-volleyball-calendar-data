@@ -73,6 +73,8 @@ class AESAdapter(ClubAdapter):
         meta = (item.get("eventType") or {}).get("eventMetaType") or {}
         if not meta.get("isAdult"):
             return None  # junior / generic
+        if not item.get("eventId"):
+            return None  # scheduler-only listing: no event page to link to
         if (item.get("affiliation") or {}).get("eventAffiliationId") != AFFILIATION_USAV:
             return None
         if _TEST_RE.search(title) or _OFFICIALS_RE.search(title):
