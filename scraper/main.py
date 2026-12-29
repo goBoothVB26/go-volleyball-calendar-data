@@ -77,6 +77,12 @@ def run(
             except Exception as exc:  # one club failing shouldn't kill the run
                 print(f"[{adapter.club_name}] failed: {exc}", file=sys.stderr)
                 failed.append(adapter.club_name)
+                # A source outage must not erase the club from the calendar:
+                # keep showing its last-known events (merge() with nothing
+                # fresh keeps the whole cache). Its .ics is left as written.
+                for event in merge(slug, [], cache):
+                    event.skill_level = normalize_skill(event.skill_level)
+                    all_events.append(event)
                 continue
 
             # Health check: a successful scrape with 0 events, while the

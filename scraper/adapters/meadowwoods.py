@@ -23,12 +23,9 @@ needed here.
 
 from datetime import datetime, timedelta
 
-import requests
-
 from ..models import Event
+from . import calendarwiz
 from .base import ClubAdapter
-
-API_URL = "https://www.calendarwiz.com/cwapi.php"
 LOOKAHEAD_DAYS = 90
 
 # "Adult Sports" category id from the calendar's Select Category filter
@@ -67,15 +64,7 @@ class MeadowWoodsRecreationCenterAdapter(ClubAdapter):
             # side in _is_adult_sports() below instead, exactly like the
             # (working) Goldenrod adapter's parameter set.
         }
-        response = requests.get(API_URL, params=params, timeout=30)
-        response.raise_for_status()
-        try:
-            data = response.json()
-        except ValueError as exc:
-            # Surface what the API actually returned, so a future
-            # breakage is diagnosable from the run log alone.
-            snippet = response.text[:200].replace("\n", " ")
-            raise RuntimeError(f"cwapi returned non-JSON: {snippet!r}") from exc
+        data = calendarwiz.fetch_json(params)
 
         events: list[Event] = []
         for summary in data.get("eventsummaries", []):
