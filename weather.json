@@ -1,38 +1,38 @@
 {
-  "generated": "2026-12-31T08:44:54",
+  "generated": "2026-12-31T20:46:27",
   "days": [
     {
       "date": "2026-12-31",
-      "high": 63,
-      "low": 42,
+      "high": 67,
+      "low": 44,
       "code": 3,
       "category": "overcast"
     },
     {
       "date": "2027-01-01",
-      "high": 62,
-      "low": 42,
+      "high": 66,
+      "low": 44,
       "code": 1,
       "category": "mostly_clear"
     },
     {
       "date": "2027-01-02",
-      "high": 69,
-      "low": 51,
+      "high": 68,
+      "low": 41,
       "code": 0,
       "category": "clear"
     },
     {
       "date": "2027-01-03",
-      "high": 71,
-      "low": 54,
-      "code": 3,
-      "category": "overcast"
+      "high": 70,
+      "low": 53,
+      "code": 51,
+      "category": "drizzle"
     },
     {
       "date": "2027-01-04",
-      "high": 69,
-      "low": 62,
+      "high": 73,
+      "low": 59,
       "code": 3,
       "category": "overcast"
     },
@@ -40,20 +40,20 @@
       "date": "2027-01-05",
       "high": 70,
       "low": 60,
+      "code": 3,
+      "category": "overcast"
+    },
+    {
+      "date": "2027-01-06",
+      "high": 73,
+      "low": 58,
       "code": 51,
       "category": "drizzle"
     },
     {
-      "date": "2027-01-06",
-      "high": 72,
-      "low": 60,
-      "code": 80,
-      "category": "rain"
-    },
-    {
       "date": "2027-01-07",
-      "high": 73,
-      "low": 58,
+      "high": 76,
+      "low": 62,
       "code": 3,
       "category": "overcast"
     }
