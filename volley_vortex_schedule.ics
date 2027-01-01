@@ -14,37 +14,6 @@ LOCATION:Trotwood Park
 URL:https://volleyvortex.volleyballlife.com/events
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Volley Vortex] 4s Grass Tournament: Spring Slamdown '27
-DTSTART;VALUE=DATE:20270424
-DTEND;VALUE=DATE:20270425
-UID:Volley_Vortex-4s_Grass_Tournament:_Spring_Slamdown_'27-2027-04-24T20:2
- 6:00
-DESCRIPTION:Tournament · Adults · Grass · 4s\n\nMore info: https://voll
- eyvortex.volleyballlife.com/events
-LOCATION:Trotters Park
-URL:https://volleyvortex.volleyballlife.com/events
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Volley Vortex] Queen Showdown
-DTSTART;VALUE=DATE:20270814
-DTEND;VALUE=DATE:20270815
-UID:Volley_Vortex-Queen_Showdown-2027-08-14T20:26:00
-DESCRIPTION:Tournament · Adults · Indoor · 6s\n\nMore info: https://vol
- leyvortex.volleyballlife.com/events
-LOCATION:Winter Park Volleyball Center
-URL:https://volleyvortex.volleyballlife.com/events
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Volley Vortex] Spiketember Classic
-DTSTART;VALUE=DATE:20270918
-DTEND;VALUE=DATE:20270919
-UID:Volley_Vortex-Spiketember_Classic-2027-09-18T20:26:00
-DESCRIPTION:Tournament · Adults · Grass · 4s\n\nMore info: https://voll
- eyvortex.volleyballlife.com/events
-LOCATION:Trotters Park
-URL:https://volleyvortex.volleyballlife.com/events
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[Volley Vortex] Holiday Madness Showdown
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261214
@@ -60,9 +29,40 @@ SUMMARY:[Volley Vortex] Double Up\, Triple Down | M/W Classic | Love in Vo
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270222
 UID:Volley_Vortex-Double_Up\,_Triple_Down_|_M/W_Classic_|_Love_in_Volley-2
- 027-02-20T20:26:00
+ 027-02-20T00:00:00
 DESCRIPTION:Tournament · Adults · Grass · 2s/3s\n\nMore info: https://v
  olleyvortex.volleyballlife.com/events
+LOCATION:Trotters Park
+URL:https://volleyvortex.volleyballlife.com/events
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Volley Vortex] 4s Grass Tournament: Spring Slamdown '27
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+UID:Volley_Vortex-4s_Grass_Tournament:_Spring_Slamdown_'27-2027-04-24T00:0
+ 0:00
+DESCRIPTION:Tournament · Adults · Grass · 4s\n\nMore info: https://voll
+ eyvortex.volleyballlife.com/events
+LOCATION:Trotters Park
+URL:https://volleyvortex.volleyballlife.com/events
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Volley Vortex] Queen Showdown
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+UID:Volley_Vortex-Queen_Showdown-2027-08-14T00:00:00
+DESCRIPTION:Tournament · Adults · Indoor · 6s\n\nMore info: https://vol
+ leyvortex.volleyballlife.com/events
+LOCATION:Winter Park Volleyball Center
+URL:https://volleyvortex.volleyballlife.com/events
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Volley Vortex] Spiketember Classic
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+UID:Volley_Vortex-Spiketember_Classic-2027-09-18T00:00:00
+DESCRIPTION:Tournament · Adults · Grass · 4s\n\nMore info: https://voll
+ eyvortex.volleyballlife.com/events
 LOCATION:Trotters Park
 URL:https://volleyvortex.volleyballlife.com/events
 END:VEVENT
