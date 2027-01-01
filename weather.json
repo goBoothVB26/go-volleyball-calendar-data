@@ -1,60 +1,60 @@
 {
-  "generated": "2027-01-01T09:02:22",
+  "generated": "2027-01-01T21:05:43",
   "days": [
     {
       "date": "2027-01-01",
-      "high": 68,
-      "low": 44,
+      "high": 70,
+      "low": 46,
       "code": 0,
       "category": "clear"
     },
     {
       "date": "2027-01-02",
-      "high": 65,
+      "high": 67,
       "low": 42,
       "code": 0,
       "category": "clear"
     },
     {
       "date": "2027-01-03",
-      "high": 69,
-      "low": 54,
+      "high": 71,
+      "low": 45,
       "code": 51,
       "category": "drizzle"
     },
     {
       "date": "2027-01-04",
       "high": 70,
-      "low": 58,
+      "low": 56,
       "code": 3,
       "category": "overcast"
     },
     {
       "date": "2027-01-05",
       "high": 72,
-      "low": 58,
-      "code": 3,
-      "category": "overcast"
+      "low": 60,
+      "code": 51,
+      "category": "drizzle"
     },
     {
       "date": "2027-01-06",
-      "high": 75,
+      "high": 74,
       "low": 59,
-      "code": 3,
-      "category": "overcast"
+      "code": 51,
+      "category": "drizzle"
     },
     {
       "date": "2027-01-07",
-      "high": 77,
+      "high": 75,
       "low": 61,
-      "code": 3,
-      "category": "overcast"
+      "code": 51,
+      "category": "drizzle"
     },
     {
       "date": "2027-01-08",
-      "high": 77,
-      "low": 64,
-      "code": 55,
+      "high": 74,
+      "low": 63,
+      "code": 51,
       "category": "drizzle"
     }
   ]
